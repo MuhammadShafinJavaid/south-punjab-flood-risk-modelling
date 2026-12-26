@@ -1,0 +1,62 @@
+# --- Large raw geospatial & satellite data (keep local, do not push to GitHub) ---
+data/raw/*.tif
+data/raw/*.tiff
+data/raw/*.nc
+data/raw/*.nc4
+data/raw/*.hdf
+data/raw/*.h5
+data/raw/*.grib
+data/raw/*.grib2
+data/raw/*.zip
+data/raw/*.gz
+data/raw/*.tar
+data/raw/*.tar.gz
+data/raw/*.img
+data/raw/*.dem
+data/raw/*.asc
+data/raw/*.bil
+data/raw/*.gpkg
+data/raw/*.shp
+data/raw/*.shx
+data/raw/*.dbf
+data/raw/*.prj
+data/raw/*.cpg
+data/raw/*.geojson
+data/raw/*.parquet
+
+# --- Large processed rasters (keep lightweight vector boundaries & CSVs tracked) ---
+data/processed/*.tif
+data/processed/*.tiff
+data/processed/*.nc
+data/processed/*.nc4
+data/processed/*.img
+data/processed/*.asc
+data/processed/*.zip
+
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+*.egg-info/
+
+# --- QGIS / HEC-HMS / HEC-RAS cache & binary files ---
+*.qgz~
+*.qgs~
+*.aux.xml
+*.ovr
+*.tfw
+*.wld
+*.dss
+*.bak
+*.tmp
+*.log
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
