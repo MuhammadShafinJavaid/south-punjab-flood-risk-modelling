@@ -1,0 +1,25 @@
+Metric,Value,Unit,Note
+Catchment Name,Vidor (Vidore) Hill Torrent,—,Main catchment above outer Darrah
+Locked Outlet Latitude,30.150382,deg N,WGS84 (Step 0 locked)
+Locked Outlet Longitude,70.426897,deg E,WGS84 (Step 0 locked)
+Working Projected CRS,EPSG:32642,—,30 m grid
+Basin Area (exact),754.0,km²,-2.1% vs. JICA 770 km²; -14.0% vs. 877 km²
+Basin Perimeter,208.86,km,Unsimplified 30 m boundary
+Basin Length (Lb),38.67,km,Max straight-line distance from outlet
+Elevation Min / Max,238.1 / 2319.5,m,Copernicus GLO-30 (EGM2008)
+Elevation Mean / Median,945.3 / 753.4,m,Within basin mask
+Basin Relief (H),2081.4,m,Zmax - Zmin
+Relief Ratio (Rh),0.0538,—,(H/1000) / Lb
+Form Factor (Ff),0.504,—,A / Lb²
+Elongation Ratio (Re),0.801,—,2*sqrt(A/pi) / Lb
+Circularity Ratio (Rc),0.217,—,4*pi*A / P²
+Compactness Coefficient (Kc),2.146,—,P / (2*sqrt(pi*A))
+Hypsometric Integral (HI),0.34,—,(Zmean - Zmin) / (Zmax - Zmin)
+Slope Mean / Median / Max,14.7 / 13.2 / 74.9,deg,Computed in EPSG:32642
+Steep Area (>15 deg),44.6,%,Share of catchment pixels
+Very Steep Area (>30 deg),9.5,%,Share of catchment pixels
+TWI Mean / Median / P95,6.64 / 6.07 / 11.13,—,Min tan(beta) floor = 0.001
+"Stream Length (1,000-cell thresh.)",674.56,km,~0.90 km² initiation
+"Drainage Density (1,000-cell)",0.895,km/km²,Primary threshold
+"Stream Length (2,000-cell thresh.)",507.47,km,~1.80 km² initiation
+"Drainage Density (2,000-cell)",0.673,km/km²,Threshold sensitivity check
