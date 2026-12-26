@@ -44,3 +44,20 @@ The contribution, limitations and potential transferability of the framework wil
 **Status:** Initial research design.
 
 No modelling results, validation statistics or conclusions are claimed at this stage.
+
+## Selected Study Area
+
+**Catchment:** Vidor (Vidore) Hill Torrent, Dera Ghazi Khan District, South Punjab, Pakistan
+
+### Preliminary Baseline Profile (to be verified against primary sources and DEM delineation)
+- **Approximate catchment area:** ~770–877 km² (~298 sq. mi)
+- **Reported peak / design discharge:** ~83,000 cusecs (design baseline; higher extreme peaks reported over 100,000 cusecs — exact historical record to be verified during literature review)
+- **Hydrological setting:** Steep Sulaiman Range upper catchment exiting through a defined gorge (*Darrah*) west of D.G. Khan city and fanning across the arid piedmont (*Pachad*) plain toward the D.G. Khan Canal.
+
+### Selection Rationale
+1. **Manageable spatial scale:** Compact enough for reproducible 30 m DEM delineation, terrain analysis, and preliminary rainfall–runoff modelling without heavy compute bottlenecks.
+2. **Existing benchmarks:** Previously investigated in institutional feasibility work (e.g., JICA) and peer-reviewed satellite-rainfall/hydraulic modelling studies, providing context to compare assumptions and discuss limitations transparently.
+3. **Regional water-extremes relevance:** Exemplifies the arid-piedmont paradox observed across the D.G. Khan–Rajanpur belt—destructive, short-duration monsoon flash floods alongside chronic freshwater scarcity for downstream communities.
+4. **Data-scarce suitability:** Sparse ground-gauge coverage makes it a realistic test case for integrating open global datasets (DEM, satellite precipitation, land cover, and soils) while explicitly documenting uncertainty.
+
+*Note: Exact catchment boundaries, area, morphological parameters, and hydrological inputs will be derived independently during data processing and verified against published literature.*
